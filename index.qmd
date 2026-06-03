@@ -1,0 +1,50 @@
+---
+title: "Marvin Penguin"
+about:
+  template: trestles        # options: jolla, trestles, solana, marquee, broadside
+  image: profile.png
+  image-shape: round
+  links:
+    - icon: envelope
+      text: Email
+      href: mailto:m.penguin@uct.ac.za
+    - icon: twitter
+      text: Twitter
+      href: https://twitter.com/MarvinPenguin
+    - icon: github
+      text: GitHub
+      href: https://github.com/MarvinPenguin
+    - icon: mortarboard-fill
+      text: Google Scholar
+      href: https://scholar.google.com
+    - icon: person-badge
+      text: ORCID
+      href: https://orcid.org/0000-0000-0000-0000
+---
+
+Welcome! I am an assistant professor of Computational Communication Science at the
+[Boulders Beach Institute for Digital Communication](https://example.edu),
+University of Cape Town.
+
+My research uses computational methods to study how communities form, communicate,
+and navigate information environments online — drawing somewhat liberally on lessons
+from my own species. I am particularly interested in misinformation dynamics, online
+network formation, and what penguin colonies can teach us about echo chambers.
+
+I am currently attending the [Hacking Communication Science](https://hackingcommsci.org)
+hackathon at ICA 2026 in Stellenbosch, South Africa.
+
+## Research Interests
+
+- Computational communication science
+- Online communities and collective behaviour
+- Misinformation and information ecosystems
+- Network analysis and colony dynamics
+
+## Education
+
+**PhD in Communication Science** | University of Cape Town | 2022
+
+**MSc in Communication Science** *(cum laude)* | Stellenbosch University | 2018
+
+**BA in Media Studies** | University of Pretoria | 2016

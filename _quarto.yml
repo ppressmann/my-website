@@ -1,0 +1,28 @@
+project:
+  type: website
+  output-dir: docs  # local build output; GitHub Actions deploys to gh-pages branch
+
+website:
+  title: "Marvin Penguin"
+  navbar:
+    logo: logo.png
+    left:
+      - href: index.qmd
+        text: Home
+      - href: publications.qmd
+        text: Publications
+      - href: talks.qmd
+        text: Talks
+    right:
+      - href: cv.qmd
+        text: CV
+
+  # Footer
+  page-footer:
+    center: "© 2026 Marvin Penguin"
+
+format:
+  html:
+    theme: litera        # try: cosmo, flatly, minty, quartz, sandstone, yeti
+    css: styles.css
+    toc: false
